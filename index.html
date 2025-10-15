@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CV Mkhtar</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#003366"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">CV Mkhtar</div>
+    </div>
+    <div class="actions">
+      <button id="langToggle" aria-label="Toggle language">AR</button>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <button data-section="profile" class="active">Profile</button>
+    <button data-section="skills">Skills</button>
+    <button data-section="education">Education</button>
+    <button data-section="languages">Languages</button>
+    <button data-section="contact">Contact</button>
+  </nav>
+
+  <main id="app">
+    <!-- Profile -->
+    <section id="profile" class="section">
+      <div class="photo-placeholder" id="photoPlaceholder">🖼️<br><small>Place photo here</small></div>
+      <h1 id="name">Mkhtar Mohammed Abdu Saeed</h1>
+      <p id="title">Information Technology Engineer</p>
+      <p id="summary">Seeking a position in the field of Information Technology where I can apply my skills in system development, mobile application design, and software maintenance to enhance digital performance and contribute to modern technological solutions.</p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section hide">
+      <ul id="skillsList">
+        <li>Social media website design with high efficiency</li>
+        <li>Mobile application development</li>
+        <li>Software maintenance</li>
+        <li>System development</li>
+        <li>Computer skills</li>
+        <li>Communication skills</li>
+        <li>Leadership skills</li>
+      </ul>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section hide">
+      <p>Bachelor’s Degree in Information Technology – Taiz University (Al-Turba Branch) – 2023</p>
+    </section>
+
+    <!-- Languages -->
+    <section id="languages" class="section hide">
+      <ul>
+        <li>Arabic: Professional</li>
+        <li>English: 80%</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section hide">
+      <p>Location: Taiz – Yemen</p>
+      <p>Phone: 736266265</p>
+      <p>
+        <a id="downloadPdf" href="CV_Mkhtar_Bilingual.pdf" download>📄 Download CV (PDF)</a>
+      </p>
+      <p>
+        <a href="mailto:example@example.com">✉️ Send email</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">Designed by Mkhtar IT</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
